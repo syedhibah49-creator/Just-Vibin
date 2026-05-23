@@ -8,7 +8,7 @@ CORS(app)
 def home():
     return "Server is running"
 
-@app.route("/api", methods=["POST"])
+@app.route("/api", methods=["POST", "GET"])
 def api():
     data = request.get_json()
     text = data.get("text", "")
